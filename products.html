@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products | North Star Bakery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<h1>Our Products</h1>
+<h2>Breads</h2>
+<p>Fresh bread: $4 to $8.</p>
+<figure>
+<img src="media/bakery-signature-loaf.jpg" alt="Fresh Signature Loaf bread" width="300">
+<figcaption>Our Signature Loaf.</figcaption>
+</figure>
+<h2>Pastries</h2>
+<p>Croissants and muffins: $2 to $5.</p>
+<h2>Cakes</h2>
+<p>Cakes for special occasions: $20 to $45.</p>
+<section aria-labelledby="favorite-heading">
+<h2 id="favorite-heading">Choose Your Favorite</h2>
+<p>Select your favorite bakery item. We will remember your choice.</p>
+<label for="favorite-item">Bakery item:</label>
+<select id="favorite-item">
+<option value="">Choose one</option>
+</select>
+<button type="button" id="save-favorite">Save Favorite</button>
+<p id="favorite-message" aria-live="polite"></p>
+</section>
+</main>
+<footer><p>North Star Bakery</p></footer>
+<script src="script.js" defer></script>
+</body>
+</html>

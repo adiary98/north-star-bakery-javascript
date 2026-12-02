@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | North Star Bakery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<h1>Contact Us</h1>
+<p>Send a question or pre-order request.</p>
+<form id="contact-form" action="#" method="get" novalidate>
+<fieldset>
+<legend>Your Request</legend>
+<p><label for="name">Name:</label> <input id="name" name="name" required> <span id="name-error" class="error" aria-live="polite"></span></p>
+<p><label for="email">Email:</label> <input id="email" name="email" type="email" required> <span id="email-error" class="error" aria-live="polite"></span></p>
+<p><label for="date">Pickup date:</label> <input id="date" name="date" type="date"></p>
+<p><label for="type">Request type:</label>
+<select id="type" name="type" required>
+<option value="">Choose one</option>
+<option value="preorder">Pre-order</option>
+<option value="question">General question</option>
+</select></p>
+<p><label for="items">Item details:</label> <textarea id="items" name="items"></textarea></p>
+<p><label for="allergies">Allergy notes (optional):</label> <textarea id="allergies" name="allergies"></textarea></p>
+</fieldset>
+<button type="submit">Submit</button>
+<p id="form-message" aria-live="polite"></p>
+</form>
+<h2>Location and Hours</h2>
+<p>P. Sherman, 42 Wallaby Way, Sydney. Monday to Saturday, 7 AM to 5 PM.</p>
+</main>
+<footer><p>North Star Bakery</p></footer>
+<script src="script.js" defer></script>
+</body>
+</html>
